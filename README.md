@@ -163,29 +163,26 @@ STAYZY/
 
 ---
 
-## 🔐 Environment Variables
-
-Create a `.env` file in the root directory and add the following variables:
-
-```
-CLOUD_NAME=
-CLOUD_API_KEY=
-CLOUD_API_SECRET=
-LIQ_KEY=
-ATLASDB_URL=
-SECRET=
-```
-
-> ⚠️ Never commit `.env` to GitHub.
-
----
-
 ## 🌍 Deployment
 
 - Deployed on **Render**
 - Uses MongoDB Atlas for production database
 - Cloudinary for image storage
 - PWA-enabled for installable experience
+
+---
+
+## ⚠️ Important Note
+
+> 🚨 This repository is **documentation-only**.  
+> The actual source code is maintained in a **private repository**.
+
+If you are:
+- 💼 Recruiter / HR  
+- 🤝 Contributor  
+- 👨‍💻 Developer interested in collaboration  
+
+📩 Feel free to contact: **memongulam45@gmail.com**
 
 ---
 
